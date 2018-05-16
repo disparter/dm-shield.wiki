@@ -7,3 +7,7 @@
 
 # **About the Framework **
 ## **IONIC Reference: **https://ionicframework.com/getting-started
+
+## Personal Advice
+
+### Buy the books!
